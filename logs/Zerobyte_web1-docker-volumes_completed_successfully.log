@@ -2,18 +2,18 @@ Volume: web1-local
 Repository: backblaze
 Schedule: web1-docker-volumes
 Overview:
-- Data added: 543 MiB
-- Data stored: 106 MiB
+- Data added: 507 MiB
+- Data stored: 99.5 MiB
 - Total files processed: 23,374
-- Total bytes processed: 3.09 GiB
+- Total bytes processed: 3.1 GiB
 Backup Statistics:
-- Files new: 27
-- Files changed: 122
-- Files unmodified: 23,225
+- Files new: 29
+- Files changed: 113
+- Files unmodified: 23,232
 - Dirs new: 13
-- Dirs changed: 135
-- Dirs unmodified: 5,797
-- Data blobs: 787
-- Tree blobs: 127
-- Total duration: 18s
-- Snapshot: 8bf62aa3f844edbea4f554468876e8838784198768314b178ef7634a5d0159a2
+- Dirs changed: 140
+- Dirs unmodified: 5,788
+- Data blobs: 758
+- Tree blobs: 129
+- Total duration: 16s
+- Snapshot: 1db65b4714c99c757f976ede7d11ca31e7432a0f178e9e0369db6d937f2062e1
