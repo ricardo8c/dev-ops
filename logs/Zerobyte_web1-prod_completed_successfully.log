@@ -3,7 +3,7 @@ Repository: backblaze
 Schedule: web1-prod
 Overview:
 - Data added: 22.8 MiB
-- Data stored: 2.45 MiB
+- Data stored: 2.43 MiB
 - Total files processed: 5,253
 - Total bytes processed: 365 MiB
 Backup Statistics:
@@ -15,5 +15,5 @@ Backup Statistics:
 - Dirs unmodified: 674
 - Data blobs: 46
 - Tree blobs: 9
-- Total duration: 5s
-- Snapshot: 86d484ce6889fb836753bd3f56f21d5f36d505faec9c3146ce5de27ee94d664f
+- Total duration: 8s
+- Snapshot: ff9a59a8122c9cf961867312e42972f606ce34ce732e23308599d2d6c5b7a7fa
