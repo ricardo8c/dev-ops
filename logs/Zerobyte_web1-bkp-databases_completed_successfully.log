@@ -15,5 +15,5 @@ Backup Statistics:
 - Dirs unmodified: 0
 - Data blobs: 10
 - Tree blobs: 4
-- Total duration: 6s
-- Snapshot: cf8299e1eb20d888f945acdb460743bbf7bbf342c03fb212609af295a2cbe461
+- Total duration: 5s
+- Snapshot: d31a3a0bc09b2368298895f10d82e5c06912e502ccfe3eddb271873e194a6f88
