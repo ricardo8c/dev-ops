@@ -2,7 +2,7 @@ Volume: web1-local
 Repository: idrivee2-kl
 Schedule: web1-bkp-databases
 Overview:
-- Data added: 18.5 MiB
+- Data added: 18.4 MiB
 - Data stored: 2.9 MiB
 - Total files processed: 4
 - Total bytes processed: 475 MiB
@@ -15,5 +15,5 @@ Backup Statistics:
 - Dirs unmodified: 0
 - Data blobs: 10
 - Tree blobs: 4
-- Total duration: 4s
-- Snapshot: 332e63cd1020e6f886fafff503a049296caa0cc4ed46101c37c85ed1cceb2891
+- Total duration: 5s
+- Snapshot: d0895e285ad8ec9cb52a229bcbb5acdcb568a5803861ab2cdb25f2f71c3a1128
