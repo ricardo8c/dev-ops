@@ -8,12 +8,12 @@ Overview:
 - Total bytes processed: 365 MiB
 Backup Statistics:
 - Files new: 0
-- Files changed: 3
-- Files unmodified: 5,250
+- Files changed: 4
+- Files unmodified: 5,249
 - Dirs new: 0
-- Dirs changed: 9
-- Dirs unmodified: 674
-- Data blobs: 46
-- Tree blobs: 9
-- Total duration: 5s
-- Snapshot: cd101a50fa1ea2e44aef37fb73447e78089c11a3390264601da340d4db91d4db
+- Dirs changed: 11
+- Dirs unmodified: 672
+- Data blobs: 47
+- Tree blobs: 11
+- Total duration: 7s
+- Snapshot: 342b74f8a9dd48a389dcc70b2ffaf13971f3e990b36797e56791cf8eaab2b4b3
