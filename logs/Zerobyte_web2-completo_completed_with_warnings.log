@@ -2,8 +2,8 @@ Volume: web2
 Repository: idrivee2-kl
 Schedule: web2-completo
 Overview:
-- Data added: 15.6 MiB
-- Data stored: 1.54 MiB
+- Data added: 18.1 MiB
+- Data stored: 1.75 MiB
 - Total files processed: 32
 - Total bytes processed: 486 MiB
 Backup Statistics:
@@ -13,7 +13,7 @@ Backup Statistics:
 - Dirs new: 0
 - Dirs changed: 11
 - Dirs unmodified: 38
-- Data blobs: 31
+- Data blobs: 36
 - Tree blobs: 12
-- Total duration: 6s
-- Snapshot: e720c190b54a361b65fb394d34796aa212c3b7b5464b592d99725709192419ef
+- Total duration: 8s
+- Snapshot: 5db318ada4cfe6ef0aa9f1db103b36904746c303c4c74d62dcbbcf050d28ecc0
